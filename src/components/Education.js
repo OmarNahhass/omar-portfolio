@@ -15,11 +15,10 @@ export default function Education() {
           </div>
           <div className="edu-meta">Sep 2022 – Present · Montreal, QC</div>
           <ul className="edu-bullets">
-            <li>Cumulative GPA: 3.90/4.30</li>
             <li>
-              Relevant coursework: Data Structures, Algorithms, Operating
-              Systems, Web Programming, Probability & Statistics, Linear
-              Algebra, Artificial Intelligence
+              Relevant coursework: Data Structures & Algorithms, Software
+              Engineering, Operating Systems, Web Development, UI Design,
+              Object-Oriented Programming, Principles of Programming Languages
             </li>
             <li>Active member of the Concordia Chess Club</li>
           </ul>
@@ -36,9 +35,6 @@ export default function Education() {
           <div className="edu-school">Burnaby North Secondary School</div>
           <div className="edu-degree">High School Diploma</div>
           <div className="edu-meta">Sep 2017 – Jun 2022 · Burnaby, BC</div>
-          <ul className="edu-bullets">
-            <li>Cumulative GPA: 3.75/4.0</li>
-          </ul>
         </div>
       </div>
     </section>

@@ -1,19 +1,5 @@
 const projects = [
   {
-    name: "distsys-go",
-    desc: "Dynamo-design-inspired distributed key-value store. Built on an RPC layer over raw TCP, it uses consistent hashing to route keys to nodes, quorum replication to balance consistency with availability, and vector clocks to detect conflicts between replicas.",
-    tags: [
-      "Go",
-      "Distributed Systems",
-      "TCP",
-      "Consistent Hashing",
-      "Vector Clocks",
-      "Gossip Protocol",
-    ],
-    live: null,
-    github: "https://github.com/OmarNahhass/distsys-go",
-  },
-  {
     name: "Clinic Notify",
     desc: "Full-stack web app that tells patients when to expect a call about their lab results. Staff add an order, the patient gets a text or email in English or French with a callback window that skips weekends, holidays and clinic closures, and staff work through a daily callback list. The live demo gives each visitor their own fictional clinic.",
     tags: [
@@ -27,6 +13,20 @@ const projects = [
     ],
     live: "https://clinic-notify-demo.omarnahhas.workers.dev",
     github: "https://github.com/OmarNahhass/clinic-notify",
+  },
+  {
+    name: "distsys-go",
+    desc: "Dynamo-design-inspired distributed key-value store. Built on an RPC layer over raw TCP, it uses consistent hashing to route keys to nodes, quorum replication to balance consistency with availability, and vector clocks to detect conflicts between replicas.",
+    tags: [
+      "Go",
+      "Distributed Systems",
+      "TCP",
+      "Consistent Hashing",
+      "Vector Clocks",
+      "Gossip Protocol",
+    ],
+    live: null,
+    github: "https://github.com/OmarNahhass/distsys-go",
   },
   {
     name: "FightLedger",
