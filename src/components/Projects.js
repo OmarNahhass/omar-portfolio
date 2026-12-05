@@ -14,6 +14,21 @@ const projects = [
     github: "https://github.com/OmarNahhass/distsys-go",
   },
   {
+    name: "Clinic Notify",
+    desc: "Full-stack web app that tells patients when to expect a call about their lab results. Staff add an order, the patient gets a text or email in English or French with a callback window that skips weekends, holidays and clinic closures, and staff work through a daily callback list. The live demo gives each visitor their own fictional clinic.",
+    tags: [
+      "TypeScript",
+      "React",
+      "Node.js",
+      "Express",
+      "PostgreSQL",
+      "Docker",
+      "Playwright",
+    ],
+    live: "https://clinic-notify-demo.omarnahhas.workers.dev",
+    github: "https://github.com/OmarNahhass/clinic-notify",
+  },
+  {
     name: "FightLedger",
     desc: "Full-stack social betting tracker for MMA. Bets settle automatically on login, with a public leaderboard, a follow system with a live activity feed, and detailed ROI analytics.",
     tags: [
