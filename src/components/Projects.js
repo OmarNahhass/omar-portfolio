@@ -1,7 +1,7 @@
 const projects = [
   {
     name: "Clinic Notify",
-    desc: "Full-stack web app that tells patients when to expect a call about their lab results. Staff add an order, the patient gets a text or email in English or French with a callback window that skips weekends, holidays and clinic closures, and staff work through a daily callback list. The live demo gives each visitor their own fictional clinic.",
+    desc: "Full-stack waiting list for specialist clinics, in English and French. Each patient gets a private page with their place in line, an estimated wait, and a plain explanation when it changes. Estimates come from each clinic's recent pace, and were tested against simulated waiting lists. It also tells patients when to expect a call about their lab results. The live demo gives each visitor their own fictional clinic.",
     tags: [
       "TypeScript",
       "React",
